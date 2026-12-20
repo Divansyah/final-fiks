@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kelana Nusantara — jelajahi destinasi indah di Indonesia dengan perjalanan yang tertata dan harga jujur.">
+  <title>Kelana Nusantara — Jelajahi Keindahan Indonesia</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml" alt="foto">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#beranda" class="logo">
+        <span class="logo-icon">KN</span>
+        <span>Kelana <span class="accent">Nusantara</span></span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#beranda">Beranda</a>
+        <a href="#destinasi">Destinasi</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#ulasan">Ulasan</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container">
+        <span class="badge">Jelajahi Indonesia</span>
+        <h1>Temukan Pesona <span class="accent-text">Nusantara</span></h1>
+        <p>Dari danau di kaki gunung hingga pulau-pulau tropis, pilih perjalanan impianmu.</p>
+
+        <form class="search-box" id="searchForm">
+          <input type="search" id="searchInput" placeholder="Cari destinasi (contoh: Bali)" aria-label="Cari destinasi">
+          <button class="btn" type="submit">Cari</button>
+        </form>
+
+        <div class="tags">
+          <span>Populer:</span>
+          <button type="button" data-search="Bali">Bali</button>
+          <button type="button" data-search="Anambas">Anambas</button>
+          <button type="button" data-search="Labuan Bajo">Labuan Bajo</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="destinasi">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Pilihan perjalanan</p>
+          <h2>Destinasi Unggulan</h2>
+          <p>Empat tempat istimewa untuk memulai petualanganmu di Indonesia.</p>
+        </div>
+
+        <div class="filters">
+          <button class="filter active" type="button" data-filter="semua">Semua</button>
+          <button class="filter" type="button" data-filter="pantai">Pantai</button>
+          <button class="filter" type="button" data-filter="pegunungan">Pegunungan</button>
+        </div>
+
+        <p class="result-info" id="resultInfo" aria-live="polite">Menampilkan 4 destinasi</p>
+
+        <div class="destinations-grid" id="destinationGrid">
+          <article class="card destination-card" data-category="pegunungan"
+                   data-search="danau beratan bali bedugul pura ulun danu gunung pegunungan"
+                   data-price="1250000">
+            <div class="card-image">
+              <img src="images/dest-bali.jpg" alt="Pura Ulun Danu Beratan di tepi Danau Beratan, Bali" loading="lazy">
+              <span class="price"><span class="price-value"></span> <small>/ orang</small></span>
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Danau Beratan</h3>
+                <span class="rating">★ 4,8</span>
+              </div>
+              <p class="location">Bali</p>
+              <p class="card-desc">Pura di tepi danau yang tenang, udara sejuk Bedugul, dan pemandangan pegunungan yang menenangkan.</p>
+              <div class="card-foot">
+                <span>3 Hari 2 Malam</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card destination-card" data-category="pantai"
+                   data-search="pulau bawah anambas kepulauan riau laut pantai vila air"
+                   data-price="2450000">
+            <div class="card-image">
+              <img src="images/hero.jpg" alt="Vila di atas air di Pulau Bawah, Kepulauan Anambas" loading="lazy">
+              <span class="price"><span class="price-value"></span> <small>/ orang</small></span>
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Pulau Bawah</h3>
+                <span class="rating">★ 4,9</span>
+              </div>
+              <p class="location">Kepulauan Anambas</p>
+              <p class="card-desc">Air laut sebening kristal, vila di atas air, dan ketenangan pulau kecil yang jauh dari keramaian.</p>
+              <div class="card-foot">
+                <span>4 Hari 3 Malam</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card destination-card" data-category="pantai"
+                   data-search="labuan bajo nusa tenggara timur flores komodo laut pantai senja"
+                   data-price="1950000">
+            <div class="card-image">
+              <img src="images/banner.jpg" alt="Senja di laut Labuan Bajo, Nusa Tenggara Timur" loading="lazy">
+              <span class="price"><span class="price-value"></span> <small>/ orang</small></span>
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Labuan Bajo</h3>
+                <span class="rating">★ 4,8</span>
+              </div>
+              <p class="location">Nusa Tenggara Timur</p>
+              <p class="card-desc">Gerbang menuju Komodo dengan perbukitan savana, laut biru, dan senja yang memukau.</p>
+              <div class="card-foot">
+                <span>3 Hari 2 Malam</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card destination-card" data-category="pegunungan"
+                   data-search="puncak jaya papua gunung pegunungan pendakian gletser"
+                   data-price="3200000">
+            <div class="card-image">
+              <img src="images/gallery-mountains.jpg" alt="Pegunungan Puncak Jaya, Papua" loading="lazy">
+              <span class="price"><span class="price-value"></span> <small>/ orang</small></span>
+            </div>
+            <div class="card-body">
+              <div class="card-top">
+                <h3>Puncak Jaya</h3>
+                <span class="rating">★ 4,9</span>
+              </div>
+              <p class="location">Papua</p>
+              <p class="card-desc">Puncak tertinggi di Indonesia dengan gletser tropis, jalur pendakian menantang, dan pemandangan pegunungan yang megah.</p>
+              <div class="card-foot">
+                <span>5 Hari 4 Malam</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="no-results" id="noResults" hidden>Destinasi tidak ditemukan. Coba kata kunci atau filter lain.</p>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="galeri">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Sudut-sudut Indonesia</p>
+          <h2>Galeri Perjalanan</h2>
+          <p>Klik foto untuk melihat ukuran lebih besar.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item" type="button" data-img="images/dest-bali.jpg" data-caption="Danau Beratan, Bali">
+            <img src="images/dest-bali.jpg" alt="Danau Beratan, Bali" loading="lazy">
+            <span>Danau Beratan, Bali</span>
+          </button>
+          <button class="gallery-item" type="button" data-img="images/hero.jpg" data-caption="Pulau Bawah, Kepulauan Anambas">
+            <img src="images/hero.jpg" alt="Pulau Bawah, Kepulauan Anambas" loading="lazy">
+            <span>Pulau Bawah, Anambas</span>
+          </button>
+          <button class="gallery-item" type="button" data-img="images/banner.jpg" data-caption="Labuan Bajo, Nusa Tenggara Timur">
+            <img src="images/banner.jpg" alt="Labuan Bajo, Nusa Tenggara Timur" loading="lazy">
+            <span>Labuan Bajo, NTT</span>
+          </button>
+          <button class="gallery-item" type="button" data-img="images/gallery-mountains.jpg" data-caption="Puncak Jaya, Papua">
+            <img src="images/gallery-mountains.jpg" alt="Puncak Jaya, Papua" loading="lazy">
+            <span>Puncak Jaya, Papua</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="ulasan">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Cerita pelancong</p>
+          <h2>Kata Mereka</h2>
+          <p>Pengalaman nyata dari orang-orang hebat yang menjelajah bersama kami.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="card review">
+            <p class="stars">★★★★★</p>
+            <p>"Perjalanan ke Danau Beratan sangat rapi. Hotel, transportasi, dan pemandu semuanya sesuai rencana."</p>
+            <div class="reviewer">
+              <img src="images\jokowi.jpg" alt="Joko Widodo" loading="lazy">
+              <div><strong>Joko Widodo</strong><span>Solo, Jawa Tengah</span></div>
+            </div>
+          </article>
+
+          <article class="card review">
+            <p class="stars">★★★★★</p>
+            <p>"Pantainya bagus tapi masih ada yang lebih bagus di kanmpung saya yaitu Panrita Lopi."</p>
+            <div class="reviewer">
+              <img src="images\megawati.jpg" alt="Megawati" loading="lazy">
+              <div><strong>Megawati Soekarnoputri</strong><span>Surabaya, Jawa Timur</span></div>
+            </div>
+          </article>
+
+          <article class="card review">
+            <p class="stars">★★★★★</p>
+            <p>"Pulau Bawah benar-benar tenang. Tim Kelana Nusantara cepat membalas dan membantu setiap kebutuhan kami."</p>
+            <div class="reviewer">
+              <img src="images\prabowo.jpg" alt="Prabowo Subianto" loading="lazy">
+              <div><strong>Prabowo Subianto</strong><span>Jakarta</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="kontak">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#beranda" class="logo">
+          <span class="logo-icon">KN</span>
+          <span>Kelana <span class="accent">Nusantara</span></span>
+        </a>
+        <p>Membantu kamu menjelajahi keindahan Indonesia dengan perjalanan yang tertata, harga jujur, dan pelayanan ramah.</p>
+      </div>
+
+      <div>
+        <h4>Jelajahi</h4>
+        <a href="#destinasi">Destinasi</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#ulasan">Ulasan</a>
+      </div>
+
+      <div>
+        <h4>Kontak</h4>
+        <a href="mailto:info@kemenpar.go.id">halo@kelananusantara.id</a>
+        <p>+62 812-3456-7890</p>
+        <p>Makassar, Indonesia</p>
+      </div>
+
+      <div>
+        <h4>Ikuti Kami</h4>
+        <a href="https://www.instagram.com/pesona.indonesia" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/pesona.indonesia" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.youtube.com/c/PesonaIndonesiaofficial" target="_blank" rel="noopener">YouTube</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year">2026</span> Kelana Nusantara.</p>
+      <p>Mulia Pambudi Divansyah Gaffang</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galeri foto">
+    <button class="lightbox-close" id="closeLightbox" type="button" aria-label="Tutup">×</button>
+    <figure>
+      <img id="lightboxImage" src="images/dest-bali.jpg" alt="">
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
